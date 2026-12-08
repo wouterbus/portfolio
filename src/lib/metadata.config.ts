@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   name: 'Studio W',
   title: 'Studio W - Web Development & Design',
   description: 'Portfolio of Wouter Bus – Creative developer and designer crafting modern web experiences.',
-  url: import.meta.env.VITE_SITE_URL || 'https://wouterbus.com',
+  url: import.meta.env.VITE_SITE_URL || 'https://wouter-bus.web.app',
   author: 'Wouter Bus',
   locale: 'en_US',
   siteName: 'Studio W',

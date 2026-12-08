@@ -75,7 +75,7 @@ function Footer() {
     <div className="footer-container" id="contact">
       <div className="footer-left">
         <div className="footer-links">
-          <a href="mailto:info@wouterbus.com" className="footer-link">info@wouterbus.com</a>
+          <a href="mailto:wouter_bus@hotmail.com" className="footer-link">wouter_bus@hotmail.com</a>
           <span className="footer-separator">•</span>
           <a href="https://wa.me/5521991347181" target="_blank" rel="noopener noreferrer" className="footer-link">+5521991347181</a>
         </div>

@@ -23,9 +23,9 @@ export default function CVDownloadBox({ item, onSectionChange }: CVDownloadBoxPr
   const handleDownload = (language: string) => {
     // Download CV based on language
     const cvFiles = {
-      'Portuguese': '/downloables/resumes/Currículo Wouter.pdf',
-      'Dutch': '/downloables/resumes/CV Wouter.pdf',
-      'English': '/downloables/resumes/Resumé English.pdf'
+      'Portuguese': '/downloables/resumes/Wouter_Resume_Currículo_Pt.pdf',
+      'Dutch': '/downloables/resumes/Wouter_Bus_CV_NL.pdf',
+      'English': '/downloables/resumes/Wouter_Bus_Resume_EN.pdf'
     };
 
     const filePath = cvFiles[language as keyof typeof cvFiles];

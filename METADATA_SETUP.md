@@ -7,20 +7,26 @@ This document describes the metadata system created for the portfolio website.
 ### 1. Configuration Files
 
 #### `src/lib/metadata.config.ts`
+
 Contains default metadata configuration and utility functions:
+
 - `SITE_CONFIG` - Site-wide configuration constants
 - `DEFAULT_METADATA` - Default metadata values
 - `getImageUrl()` - Helper to generate full image URLs
 - `getPageUrl()` - Helper to generate full page URLs
 
 #### `src/types/metadata.ts`
+
 TypeScript type definitions for metadata configuration:
+
 - `MetadataConfig` interface - Complete type definition for all metadata options
 
 ### 2. Components
 
 #### `src/components/SEO/SEO.tsx`
+
 Main SEO component (React 19 compatible, no external dependencies):
+
 - Manages all meta tags, Open Graph, and Twitter Card tags
 - Uses `useEffect` to update DOM directly
 - Supports article metadata for blog/project pages
@@ -28,17 +34,21 @@ Main SEO component (React 19 compatible, no external dependencies):
 - Fully typed with TypeScript
 
 #### `src/components/SEO/index.ts`
+
 Barrel export for easier imports
 
 #### `src/components/SEO/README.md`
+
 Complete documentation with usage examples
 
 ### 3. Examples & Documentation
 
 #### `src/lib/metadata.examples.ts`
+
 Code examples showing how to use the SEO component in different scenarios
 
 #### `METADATA_SETUP.md` (this file)
+
 Overview documentation
 
 ## Setup
@@ -72,6 +82,7 @@ function MyPage() {
 The old `updateSeo` function can be replaced with the SEO component:
 
 **Before:**
+
 ```tsx
 import { updateSeo } from '../../lib/seo';
 
@@ -86,6 +97,7 @@ useEffect(() => {
 ```
 
 **After:**
+
 ```tsx
 import SEO from '../../components/SEO/SEO';
 
@@ -125,7 +137,7 @@ export const SITE_CONFIG = {
   name: 'Studio W',
   title: 'Studio W - Web Development & Design',
   description: 'Portfolio of Wouter Bus...',
-  url: 'https://wouterbus.com',
+  url: 'https://wouter-bus.web.app',
   // ... more config
 };
 ```
@@ -148,6 +160,7 @@ The default cover image is set to `/cover-meta-data.png` which should be in your
 ## Testing
 
 Test your metadata using:
+
 - [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/)
 - [Twitter Card Validator](https://cards-dev.twitter.com/validator)
 - [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/)

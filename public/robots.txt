@@ -1,5 +1,5 @@
 # robots.txt for Studio W Portfolio
-# https://wouterbus.com/robots.txt
+# https://wouter-bus.web.app/robots.txt
 
 # Allow all search engines to crawl the entire site
 User-agent: *
@@ -11,7 +11,7 @@ Disallow: /admin/
 Disallow: /api/
 
 # Sitemap location (update when sitemap.xml is created)
-Sitemap: https://wouterbus.com/sitemap.xml
+Sitemap: https://wouter-bus.web.app/sitemap.xml
 
 # Crawl-delay (optional - helps prevent overloading server)
 # Uncomment if needed:

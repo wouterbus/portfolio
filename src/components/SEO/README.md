@@ -102,7 +102,7 @@ export const SITE_CONFIG = {
   name: 'Studio W',
   title: 'Studio W - Web Development & Design',
   description: 'Portfolio of Wouter Bus...',
-  url: 'https://wouterbus.com',
+  url: 'https://wouter-bus.web.app',
   // ... more config
 };
 ```
@@ -110,6 +110,7 @@ export const SITE_CONFIG = {
 ## Examples
 
 ### Home Page
+
 ```tsx
 <SEO
   title="Studio W - Web Development & Design"
@@ -119,6 +120,7 @@ export const SITE_CONFIG = {
 ```
 
 ### Portfolio Page
+
 ```tsx
 <SEO
   title="Portfolio – Studio W"
@@ -129,6 +131,7 @@ export const SITE_CONFIG = {
 ```
 
 ### Project Detail Page
+
 ```tsx
 <SEO
   title={`${project.title} – Studio W`}

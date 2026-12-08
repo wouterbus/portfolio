@@ -129,7 +129,7 @@ export default function Contact() {
         <div className="contact-grid">
         <div className="contact-card">
           <p>{T.email}</p>
-          <a className="contact-link" href="mailto:info@wouterbus.com">info@wouterbus.com</a>
+          <a className="contact-link" href="mailto:wouter_bus@hotmail.com">wouter_bus@hotmail.com</a>
           <p>{T.whatsapp}</p>
           <a className="contact-link" href="https://wa.me/message/VKLXCTKG6XQCE1" target="_blank" rel="noopener noreferrer">+55 21 99134-7181</a>
           <p>{T.github}</p>

@@ -2,7 +2,7 @@ import { createClient } from '@sanity/client';
 import fs from 'fs/promises';
 import path from 'path';
 
-const siteOrigin = process.env.SITE_ORIGIN || 'https://wouterbus.com';
+const siteOrigin = process.env.SITE_ORIGIN || 'https://wouter-bus.web.app';
 const distDir = path.resolve(process.cwd(), 'dist');
 
 const client = createClient({
